@@ -33,7 +33,7 @@ import mail from "../assets/32.svg";
 import facebook from "../assets/33.svg";
 import youtube from "../assets/34.svg";
 import { useState } from "react";
-function Header() {
+function ProductPage() {
   const [q1, set1] = useState(false);
   const [q2, set2] = useState(false);
   const [q3, set3] = useState(false);
@@ -511,4 +511,4 @@ function Header() {
   );
 }
 
-export default Header;
+export default ProductPage;

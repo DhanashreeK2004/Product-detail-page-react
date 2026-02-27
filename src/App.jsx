@@ -1,11 +1,11 @@
-import Header from "./components/Header";
+import ProductPage from "./components/ProductPage";
 
 import "./styles/App.css";
 
 function App() {
   return (
     <div className="app-container">
-      <Header />
+      <ProductPage />
     </div>
   );
 }
