@@ -40,7 +40,12 @@ function ProductPage() {
   const [q4, set4] = useState(false);
   const [q5, set5] = useState(false);
   const [q6, set6] = useState(false);
-
+  const [cartCount, setCartCount] = useState(0);
+  const [added, setAdded] = useState(false);
+  const handleAddToCart = () => {
+    setCartCount(cartCount + 1);
+    setAdded(true);
+  };
   return (
     <div className="container">
       <div className="navbar">
@@ -57,6 +62,7 @@ function ProductPage() {
         </div>
         <div className="navbar2">
           <img src={logo2} />
+          {cartCount}
         </div>
       </div>
       <div className="sleepyowl1">
@@ -126,10 +132,12 @@ function ProductPage() {
           <p>BESTSELLER</p>
         </div>
       </div>
-      <div className="cart">
-        <h1>ADD TO CART</h1>
-        <p>MRP 700</p>
-      </div>
+
+      <button className="add-btn" onClick={handleAddToCart}>
+        {added ? "ADDED ✓" : "ADD TO CART"}
+        <p className="price">MRP 700</p>
+      </button>
+
       <div className="matcha">
         <img src={matcha} />
         <div className="matcha1">
