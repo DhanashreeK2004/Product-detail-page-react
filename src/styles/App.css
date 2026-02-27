@@ -1,0 +1,571 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  background: #e5e5e5;
+}
+.app-container {
+  max-width: 375px;
+  margin: 0 auto;
+  background: white;
+  min-height: 100vh;
+}
+.container {
+  height: 5800px;
+  background: #e5e5e5;
+}
+.navbar {
+  height: 60px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+}
+.navbar h2 {
+  font-size: 16px;
+}
+.navbar1 {
+  width: 150px;
+}
+.navbar1 img {
+  height: 40px;
+  width: 120px;
+}
+.navbar2 {
+  display: flex;
+  gap: 16px;
+}
+.navbar2 img {
+  width: 30px;
+  height: 30px;
+}
+.sleepyowl1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+  margin-top: 0px;
+}
+.sleepyowl1 img {
+  width: 100%;
+  height: 400px;
+}
+.homepage {
+  height: 30px;
+  background-color: white;
+  display: flex;
+  gap: 8px;
+  padding: 10px 16px;
+}
+.homepage h2 {
+  font-size: 10px;
+}
+.homepage1 {
+  height: 12px;
+  width: 12px;
+}
+.homepage2 {
+  padding: 16px 10px;
+  background: #e5e5e5;
+}
+.homepage2 p {
+  font-size: 14px;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+}
+.protein {
+  color: #1e88e5;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  background: #e5e5e5;
+}
+.protein1 {
+  color: black;
+  font-size: 26px;
+  font-weight: 600;
+}
+.star {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.star img {
+  width: 22px;
+  height: 22px;
+}
+.protein3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 40px;
+  padding: 8px 12px;
+}
+.protein3 img {
+  width: 24px;
+  height: 24px;
+}
+.protein3 p {
+  font-size: 12px;
+  font-weight: 600;
+}
+.box {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  padding: 14px 22px;
+  font-size: 10px;
+  text-align: center;
+  font-weight: 400;
+  background: #e5e5e5;
+}
+.box img {
+  height: 100px;
+  width: 80px;
+}
+.box1 {
+  border: 2px solid red;
+  border-radius: 8px;
+}
+.box4 {
+  border: 2px solid red;
+  border-radius: 8px;
+  background-color: red;
+}
+.box4 p {
+  color: white;
+}
+.cart {
+  width: 350px;
+  height: 50px;
+  background-color: rgb(44, 9, 109);
+  display: flex;
+  align-items: center;
+  padding: 12px 22px;
+  margin-left: 10px;
+  border-radius: 10px;
+}
+.cart h1 {
+  font-size: 12px;
+  color: white;
+  font-weight: 800;
+}
+.cart p {
+  font-size: 12px;
+  color: white;
+  margin-left: auto;
+}
+.matcha {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 12px 20px;
+  margin-top: 20px;
+}
+.matcha img {
+  border-radius: 50%;
+  height: 80px;
+  width: 80px;
+}
+.matcha1 {
+  height: 100px;
+  padding: 16px 6px;
+}
+.matcha1 h1 {
+  color: black;
+  font-size: 14px;
+  font-weight: 600;
+}
+.matcha1 p {
+  color: black;
+  font-size: 14px;
+  padding: 6px;
+  color: blue;
+}
+.forbes {
+  width: 100%;
+  height: 100px;
+  padding: 20px 12px;
+  display: flex;
+  align-items: center;
+  background-color: white;
+  margin-top: 10px;
+}
+.forbes img {
+  padding: 12px 16px;
+}
+.longbox {
+  height: 1700px;
+  background-color: #0b1c2d;
+  padding: 12px 12px;
+}
+.longbox img {
+  height: 350px;
+  width: 100%;
+}
+.text {
+  background: white;
+  width: 100%;
+  height: 200px;
+}
+.text h1 {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 12px;
+}
+.text p {
+  font-size: 26px;
+  padding: 0 12px;
+}
+.longbox2 {
+  width: 100%;
+  height: 470px;
+  background-color: #0b1c2d;
+  color: white;
+  padding: 30px 20px;
+}
+
+.longbox2 h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.faq {
+  border-bottom: 1px solid white;
+  padding: 15px 0;
+}
+
+.faqquestion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faqquestion h4 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.faqanswer {
+  margin-top: 10px;
+  font-size: 14px;
+  color: white;
+  line-height: 1.5;
+}
+.answer1 {
+  margin-top: 10px;
+  font-size: 14px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.ourfaq {
+  background-color: white;
+  width: 150px;
+  height: 30px;
+}
+.ourfaq h1 {
+  font-size: 12px;
+  color: black;
+  text-align: center;
+  padding: 8px 20px;
+}
+.mail {
+  background-color: red;
+  width: 100px;
+  height: 30px;
+}
+.mail h1 {
+  font-size: 12px;
+  color: white;
+  text-align: center;
+  padding: 8px 20px;
+}
+.shortbox {
+  height: 400px;
+  padding: 22px 20px;
+  background-color: white;
+}
+.shortbox p {
+  font-size: 22px;
+  color: blue;
+}
+.shortbox img {
+  width: 100%;
+  height: 300px;
+  margin-top: 20px;
+}
+.reviewssection {
+  padding: 20px;
+  background: #fff;
+}
+
+.reviewstitle {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.reviewssummary {
+  display: flex;
+  justify-content: space-between;
+}
+
+.ratingleft {
+  text-align: center;
+}
+
+.ratingnumber {
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.reviewcount {
+  font-size: 12px;
+  color: gray;
+}
+
+.ratingbars {
+  width: 55%;
+}
+
+.barrow {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.barrow span {
+  width: 15px;
+  font-size: 12px;
+}
+
+.bar {
+  flex: 1;
+  height: 6px;
+  background: #eee;
+  border-radius: 5px;
+  margin-left: 8px;
+}
+
+.fill {
+  height: 100%;
+  background: #1e73be;
+  border-radius: 5px;
+}
+
+.fill-90 {
+  width: 90%;
+}
+.fill-70 {
+  width: 70%;
+}
+.fill-0 {
+  width: 0%;
+}
+
+.reviewbtn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  background: #1e73be;
+  color: white;
+  border: none;
+  font-size: 14px;
+  border-radius: 4px;
+}
+.review {
+  padding: 16px 20px;
+  border-bottom: 1px solid #e5e5e5;
+  background: white;
+}
+
+.review1 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.reviewprofile {
+  width: 50px;
+  height: 50px;
+  background: #2b8f89;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.user h4 {
+  font-size: 14px;
+  margin: 0;
+}
+
+.verified {
+  font-size: 12px;
+
+  margin-top: 3px;
+}
+
+.recommend {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.review-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.fulltext {
+  margin-top: 6px;
+  font-size: 13px;
+
+  line-height: 1.5;
+}
+.reviewprofile1 {
+  width: 50px;
+  height: 50px;
+  background: #5426a0;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.reviewprofile2 {
+  width: 50px;
+  height: 50px;
+  background: #f3d52c;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+.reviewprofile3 {
+  width: 50px;
+  height: 50px;
+  background: #2be769;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+.junip {
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 22px;
+}
+.junip p {
+  font-size: 12px;
+  padding: 12px 12px;
+}
+.menu {
+  padding: 20px;
+  background: white;
+}
+
+.menu1 {
+  margin-bottom: 25px;
+}
+
+.menutitle {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.menu-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.menu-col {
+  width: 48%;
+}
+
+.menu-col p {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+.footer {
+  background: #f5f5f5;
+  text-align: center;
+}
+
+.top {
+  padding: 30px 20px;
+}
+
+.icons img {
+  width: 50px;
+  margin: 0 5px;
+}
+
+.footer-text {
+  font-size: 14px;
+  color: #333;
+  margin: 20px 0;
+}
+
+.newsletter {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.newsletter input {
+  padding: 10px;
+  width: 200px;
+  border: 1px solid #000;
+  outline: none;
+}
+
+.newsletter button {
+  padding: 10px 15px;
+  background: black;
+  color: white;
+  border: none;
+}
+
+.icons {
+  margin-top: 20px;
+}
+
+.icons img {
+  width: 20px;
+  margin: 0 10px;
+}
+
+.bottom {
+  background: black;
+  color: white;
+  padding: 20px 10px;
+}
+
+.links {
+  margin-top: 10px;
+}
+
+.links span {
+  margin: 0 10px;
+  font-size: 13px;
+}
